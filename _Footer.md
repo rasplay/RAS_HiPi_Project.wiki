@@ -1,11 +1,11 @@
 # Reference Site
  * [RapberryPi Village RAS Hi-Fi Project](http://www.rasplay.org/?s=HiFi)
- * [My friends github](https://github.com/zzeromin/miniOLED_for_Runeaudio)
+ * [Adafruit Python SSD1306](https://github.com/adafruit/Adafruit_Python_SSD1306)
  * [Python MPD2](https://github.com/Mic92/python-mpd2.git)
  * [Python RPi.GPIO](https://pypi.python.org/pypi/RPi.GPIO)
- * [Adafruit Python SSD1306](https://github.com/adafruit/Adafruit_Python_SSD1306)
- * [Stackexchange Q&A](https://stackexchange.com)
- * [Python unicode doc.](https://docs.python.org/2/howto/unicode.html)
+ * [Python unicode DOC.](https://docs.python.org/2/howto/unicode.html)
+ * [Python Pillow DOC.](https://pypi.python.org/pypi/Pillow/4.3.0)
+ * [My friends github](https://github.com/zzeromin/miniOLED_for_Runeaudio)
 
 ----
 **OpenMake Team Open-Project**
