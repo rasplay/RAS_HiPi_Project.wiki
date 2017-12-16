@@ -6,6 +6,8 @@
  * [Python unicode DOC.](https://docs.python.org/2/howto/unicode.html)
  * [Python Pillow DOC.](https://pypi.python.org/pypi/Pillow/4.3.0)
  * [My friends github](https://github.com/zzeromin/miniOLED_for_Runeaudio)
+ * [Clcd Project tutorial](http://buzzthisnow.com)
+ * [RuneAudio clcd-diplay](http://www.runeaudio.com/forum/lcd-display-and-buttons-in-python-tutorial-and-code-t1191.html)
 
 ----
 **OpenMake Team Open-Project**
