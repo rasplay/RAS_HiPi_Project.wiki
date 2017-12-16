@@ -1,4 +1,4 @@
-### [Example] RAS Hi-Fi `mpd_oled.py` Python Script Auto run on boot using systemctl.
+### RAS Hi-Fi `mpd_oled.py` Python Script Auto run on boot using systemctl.
 
 #### 1. write mpd_oled.py File
 
@@ -38,3 +38,6 @@ $ sudo reboot
 ```
 $ sudo systemctl status mpd_oled.service
 ```
+
+# Reference Site
+ * https://github.com/rasplay/RAS_RC_CAR_Project/wiki/Boot-On-Auto-Run
